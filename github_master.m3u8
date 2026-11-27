@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="hin",NAME="Hindi",DEFAULT=YES,AUTOSELECT=YES,URI="https://raw.githubusercontent.com/yemitr03/fda5b4ac30b960a0/refs/heads/master/audio_0/github_playlist.m3u8?_cb=1795772303"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="eng",NAME="English",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/yemitr03/fda5b4ac30b960a0/refs/heads/master/audio_1/github_playlist.m3u8?_cb=1795772303"
+#EXT-X-STREAM-INF:BANDWIDTH=400000,RESOLUTION=640x360,AUDIO="audio-group"
+https://raw.githubusercontent.com/yemitr03/fda5b4ac30b960a0/refs/heads/master/360p/github_playlist_360p.m3u8?_cb=1795772303
+#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720,AUDIO="audio-group"
+https://raw.githubusercontent.com/yemitr03/fda5b4ac30b960a0/refs/heads/master/720p/github_playlist_720p.m3u8?_cb=1795772303
+#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1920x1080,AUDIO="audio-group"
+https://raw.githubusercontent.com/yemitr03/fda5b4ac30b960a0/refs/heads/master/1080p/github_playlist_1080p.m3u8?_cb=1795772303
